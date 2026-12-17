@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DG Tours Dominica · Private Tours, Cruise Excursions & Airport Transfers</title>
+<meta name="description" content="Private tours, cruise excursions and airport transfers across Dominica with local guide Devon Greenaway.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0e2a1e; --forest2:#173d2c; --moss:#2f5a3f; --leaf:#5c8a5f;
+  --cream:#f4efe4; --paper:#fbf8f1; --ink:#18201b; --muted:#5d675f; --line:#dcd5c5;
+  --sea:#0f6e6a; --gold:#c9a95a;
+  --r:18px; --shadow:0 20px 50px -20px rgba(14,42,30,.35);
+  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input,select,textarea{font:inherit;color:inherit}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+.eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--moss);display:inline-flex;align-items:center;gap:.6rem}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
+h2 em,h1 em{font-style:italic;font-weight:300}
+.lead{color:var(--muted);font-size:1.06rem;max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;font-size:.92rem;transition:.25s;white-space:nowrap}
+.btn-dark{background:var(--forest);color:var(--cream)}
+.btn-dark:hover{background:var(--moss)}
+.btn-light{background:var(--cream);color:var(--forest)}
+.btn-light:hover{background:#fff}
+.btn-line{border:1.5px solid currentColor}
+.btn-line:hover{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+.btn svg{width:18px;height:18px}
+section{position:relative}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* top strip */
+.strip{background:var(--forest);color:var(--cream);font-size:.8rem}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:1rem}
+.strip a{opacity:.85}.strip a:hover{opacity:1}
+.lang{display:flex;gap:2px;background:rgba(255,255,255,.1);border-radius:99px;padding:2px}
+.lang button{padding:.15rem .65rem;border-radius:99px;font-size:.72rem;font-weight:700;letter-spacing:.08em}
+.lang button.on{background:var(--cream);color:var(--forest)}
+.strip-msg{display:flex;align-items:center;gap:.5rem}
+.dot{width:7px;height:7px;border-radius:50%;background:#7fd19b;box-shadow:0 0 0 4px rgba(127,209,155,.2)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.86);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+.nav.scd{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo-mark{width:42px;height:42px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:1.05rem;letter-spacing:-.04em}
+.logo b{font-family:var(--serif);font-size:1.25rem;font-weight:600;letter-spacing:-.01em;display:block;line-height:1}
+.logo small{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.links{display:flex;gap:1.9rem;font-size:.9rem;font-weight:600}
+.links a{position:relative;padding:.3rem 0}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--forest);transition:.3s}
+.links a:hover::after{width:100%}
+.nav-r{display:flex;align-items:center;gap:.8rem}
+#burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line)}
+#burger span{display:block;width:18px;height:1.5px;background:var(--ink);margin:4px auto;transition:.3s}
+#mmenu{position:fixed;inset:0;z-index:60;background:var(--forest);color:var(--cream);padding:6rem 8vw 3rem;display:flex;flex-direction:column;gap:1.2rem;transform:translateY(-100%);transition:.5s cubic-bezier(.7,0,.2,1)}
+#mmenu.open{transform:none}
+#mmenu a{font-family:var(--serif);font-size:2.1rem}
+#mclose{position:absolute;top:1.3rem;right:6vw;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);font-size:1.4rem}
+
+/* hero */
+.hero{height:calc(100svh - 112px);min-height:620px;position:relative;overflow:hidden;color:#fff;display:flex;align-items:flex-end}
+.hero-bg{position:absolute;inset:0;background:url(img/hero.jpg) center/cover;animation:kb 26s ease-in-out infinite alternate;transform-origin:60% 40%}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,16,.25) 0%,rgba(8,24,16,.05) 35%,rgba(8,24,16,.78) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:3rem}
+.hero-tag{display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:.45rem .9rem;border:1px solid rgba(255,255,255,.4);border-radius:99px;backdrop-filter:blur(6px);margin-bottom:1.4rem}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.8rem);max-width:16ch;margin-bottom:1.2rem}
+.hero p.sub{max-width:52ch;font-size:1.08rem;opacity:.92;margin-bottom:2rem}
+.search{display:grid;grid-template-columns:1.5fr 1fr 1fr auto;background:var(--paper);color:var(--ink);border-radius:22px;padding:.5rem;gap:.3rem;max-width:900px;box-shadow:var(--shadow)}
+.sf{padding:.55rem 1.1rem;border-radius:16px;display:flex;flex-direction:column;justify-content:center;transition:.2s}
+.sf:hover{background:var(--cream)}
+.sf label{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sf select,.sf input{border:0;background:transparent;font-weight:600;font-size:.96rem;outline:none;width:100%;padding:.15rem 0;appearance:none}
+.sf+.sf{border-left:1px solid var(--line)}
+.search .btn{border-radius:16px;padding:0 1.6rem}
+.hero-quote{position:absolute;right:4vw;bottom:3rem;z-index:2;width:300px;background:rgba(251,248,241,.94);color:var(--ink);border-radius:var(--r);padding:1.2rem 1.3rem;box-shadow:var(--shadow)}
+.stars{color:var(--gold);letter-spacing:2px;font-size:.9rem}
+.hero-quote p{font-family:var(--serif);font-style:italic;font-size:1.02rem;line-height:1.4;margin:.4rem 0 .7rem}
+.hero-quote small{font-size:.78rem;color:var(--muted)}
+.scroll-cue{position:absolute;left:50%;bottom:1rem;z-index:2;transform:translateX(-50%);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+
+/* ticker */
+.ticker{background:var(--forest);color:var(--cream);overflow:hidden;padding:1.1rem 0;white-space:nowrap}
+.ticker-in{display:inline-flex;gap:2.5rem;animation:tick 45s linear infinite;font-family:var(--serif);font-size:1.5rem;font-style:italic;font-weight:300}
+.ticker-in span{display:inline-flex;align-items:center;gap:2.5rem}
+.ticker-in span::after{content:"✦";font-style:normal;font-size:.8rem;color:var(--gold)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* section heads */
+.sec{padding:7rem 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem}
+.head h2{margin-top:.9rem}
+.rnav{display:none;gap:.5rem}
+.rnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);font-size:1.1rem}
+
+/* tours */
+.tours{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-auto-rows:minmax(300px,auto);gap:1.2rem}
+.tcard{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;cursor:pointer}
+.tcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s ease}
+.tcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(6,20,13,.85))}
+.tcard:hover img{transform:scale(1.07)}
+.tbody{padding:1.5rem}
+.tmeta{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.7rem}
+.chip{font-size:.7rem;font-weight:700;letter-spacing:.06em;padding:.3rem .65rem;border-radius:99px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25)}
+.tcard h3{font-size:1.75rem;margin-bottom:.35rem}
+.tcard p{font-size:.9rem;opacity:.88;margin-bottom:1rem;max-width:42ch}
+.tfoot{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-top:1px solid rgba(255,255,255,.22);padding-top:.9rem}
+.price{font-family:var(--serif);font-size:1.5rem}
+.price small{font-family:var(--sans);font-size:.72rem;opacity:.8;display:block;letter-spacing:.04em}
+.ask{font-size:.85rem;font-weight:700;opacity:.92}
+.tgo{width:46px;height:46px;border-radius:50%;background:var(--cream);color:var(--forest);display:grid;place-items:center;transition:.3s;flex:none}
+.tcard:hover .tgo{transform:rotate(-45deg)}
+.tcard.feat{grid-row:span 2;min-height:780px}
+.tcard.feat h3{font-size:2.6rem}
+.feat-list{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.2rem}
+.feat-list span{font-size:.8rem;padding:.3rem .7rem;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25)}
+.badge{position:absolute;top:1.2rem;left:1.2rem;background:var(--cream);color:var(--forest);font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:.4rem .8rem;border-radius:99px}
+
+/* map */
+.mapsec{background:var(--cream)}
+.mapgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:start}
+.mapbox{position:sticky;top:100px;background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:1.5rem;overflow:hidden}
+.mapbox svg{width:100%;height:auto;max-height:72vh;display:block;margin:0 auto}
+.island{fill:#cfdcc5;stroke:var(--moss);stroke-width:1.2}
+.island-shadow{fill:#e6e9dc}
+
+.sea-lines path{fill:none;stroke:#cfd8d4;stroke-width:.6}
+.pin{cursor:pointer}
+.pin circle.c{fill:var(--forest);stroke:var(--paper);stroke-width:2;transition:.25s}
+.pin circle.p{fill:var(--forest);opacity:0}
+.pin.on circle.c{fill:var(--sea);r:7}
+.pin.on circle.p{animation:pulse 1.6s infinite}
+@keyframes pulse{0%{opacity:.5;r:6}100%{opacity:0;r:20}}
+.pin text{font-family:var(--sans);font-size:8.5px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px;pointer-events:none}
+.pin.air circle.c{fill:var(--gold)}
+.maplegend{display:flex;gap:1.2rem;font-size:.75rem;color:var(--muted);margin-top:.6rem;justify-content:center}
+.maplegend i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--forest);margin-right:.35rem;vertical-align:middle}
+.compass{font-family:var(--serif);font-style:italic;fill:var(--muted);font-size:11px}
+.spots{display:flex;flex-direction:column;gap:1rem}
+.spot{display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;padding:.8rem;border-radius:20px;border:1px solid transparent;transition:.3s;cursor:pointer;background:transparent}
+.spot:hover,.spot.on{background:var(--paper);border-color:var(--line);box-shadow:0 10px 30px -18px rgba(0,0,0,.3)}
+.spot img{width:150px;height:110px;object-fit:cover;border-radius:14px}
+.spot h3{font-size:1.45rem;margin-bottom:.2rem}
+.spot p{font-size:.88rem;color:var(--muted)}
+.spot .where{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sea)}
+
+/* planner */
+.planner{background:var(--forest);color:var(--cream)}
+.planner .eyebrow{color:#a9c7a4}
+.planner .lead{color:rgba(244,239,228,.72)}
+.pgrid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.5rem;margin-top:3rem}
+.pset{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.pfield{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.6rem 1rem;display:flex;flex-direction:column;min-width:170px;flex:1}
+.pfield label{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.65}
+.pfield select,.pfield input{background:transparent;border:0;color:var(--cream);font-weight:600;outline:none;padding:.15rem 0}
+.pfield select option{color:var(--ink)}
+.stops{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.8rem}
+.stop{position:relative;padding-right:2.2rem!important;display:flex;gap:.8rem;align-items:center;padding:.65rem;border-radius:16px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);text-align:left;transition:.25s}
+.stop:hover{border-color:rgba(255,255,255,.35)}
+.stop img{width:54px;height:54px;border-radius:12px;object-fit:cover;flex:none}
+.stop b{display:block;font-size:.9rem;line-height:1.25}
+.stop small{font-size:.74rem;opacity:.65}
+.stop .tick{position:absolute;top:.55rem;right:.55rem;width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:.7rem;transition:.2s}
+.stop.sel{background:var(--cream);color:var(--forest);border-color:var(--cream)}
+.stop.sel .tick{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+.pcard{position:sticky;top:100px;background:var(--paper);color:var(--ink);border-radius:24px;padding:1.6rem;align-self:start}
+.pcard h3{font-size:1.7rem;margin-bottom:.3rem}
+.tl{margin:1.2rem 0;max-height:300px;overflow:auto;padding-right:.3rem}
+.tl-item{display:grid;grid-template-columns:52px 14px 1fr;gap:.6rem;align-items:start;font-size:.88rem;padding:.35rem 0}
+.tl-item time{font-weight:700;color:var(--muted);font-size:.8rem;padding-top:.05rem}
+.tl-item i{width:11px;height:11px;border-radius:50%;background:var(--forest);margin-top:.35rem;position:relative}
+.tl-item:not(:last-child) i::after{content:"";position:absolute;left:4.5px;top:12px;width:2px;height:28px;background:var(--line)}
+.tl-item.end i{background:var(--sea)}
+.empty{color:var(--muted);font-size:.9rem;padding:1rem 0;font-style:italic}
+.bar{height:10px;background:var(--cream);border-radius:99px;overflow:hidden;margin:.5rem 0 .4rem}
+.bar span{display:block;height:100%;width:0;background:var(--moss);border-radius:99px;transition:.5s}
+.bar.over span{background:#b5523b}
+.pstat{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted)}
+.pnote{margin-top:.9rem;font-size:.85rem;padding:.75rem .9rem;border-radius:12px;background:#e7f1e6;color:#244a2f}
+.pnote.warn{background:#f6e4df;color:#7a2f1f}
+.pcard .btn{width:100%;margin-top:1rem}
+.fine{font-size:.74rem;color:var(--muted);margin-top:.7rem;text-align:center}
+
+/* cruise */
+.cruise{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.cruise-img{background:url(img/cruise.jpg) center/cover;position:relative}
+.cruise-img .tagl{position:absolute;left:1.5rem;bottom:1.5rem;background:var(--paper);border-radius:16px;padding:1rem 1.2rem;font-size:.85rem;max-width:280px;box-shadow:var(--shadow)}
+.cruise-img .tagl b{font-family:var(--serif);font-size:1.3rem;display:block;font-weight:500}
+.cruise-txt{padding:6rem 5vw;background:var(--paper);display:flex;flex-direction:column;justify-content:center}
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:1.4rem;margin:2.2rem 0}
+.step{display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:2rem;font-style:italic;color:var(--leaf);line-height:1}
+.step b{display:block;font-size:1.02rem;margin-bottom:.15rem}
+.step p{color:var(--muted);font-size:.92rem}
+.ports{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.ports span{font-size:.8rem;font-weight:700;padding:.45rem .9rem;border-radius:99px;background:var(--cream)}
+
+/* transfers */
+.trans{background:var(--cream)}
+.tgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:center}
+.tpics{position:relative;height:560px}
+.tpics img{position:absolute;border-radius:22px;object-fit:cover;box-shadow:var(--shadow)}
+.tpics .a{width:78%;height:62%;top:0;left:0}
+.tpics .b{width:62%;height:48%;bottom:0;right:0;border:8px solid var(--cream)}
+.tpics .sign{position:absolute;left:8%;bottom:8%;background:var(--forest);color:var(--cream);padding:1rem 1.2rem;border-radius:14px;font-family:var(--serif);font-size:1.25rem;transform:rotate(-4deg);box-shadow:var(--shadow)}
+.tpics .sign small{display:block;font-family:var(--sans);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;opacity:.7}
+.wiz{background:var(--paper);border-radius:28px;padding:2rem;border:1px solid var(--line)}
+.wtabs{display:flex;background:var(--cream);border-radius:99px;padding:4px;margin-bottom:1.5rem}
+.wtabs button{flex:1;padding:.7rem;border-radius:99px;font-weight:700;font-size:.86rem;transition:.25s}
+.wtabs button.on{background:var(--forest);color:var(--cream)}
+.route{display:grid;grid-template-columns:1fr 46px 1fr;align-items:center;gap:.6rem;margin-bottom:1rem}
+.route .swap{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.3s}
+.route .swap:hover{transform:rotate(180deg);background:var(--cream)}
+.fbox{border:1px solid var(--line);border-radius:14px;padding:.6rem .9rem;background:#fff}
+.fbox label{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.fbox input,.fbox select{border:0;outline:none;width:100%;font-weight:600;background:transparent;padding:.15rem 0}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-bottom:.8rem}
+.frow.three{grid-template-columns:1fr 1fr 1fr}
+.vehicles{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:1rem 0}
+.veh{border:1.5px solid var(--line);border-radius:16px;padding:.9rem;text-align:left;transition:.25s;background:#fff}
+.veh b{display:block;font-size:.92rem}
+.veh small{color:var(--muted);font-size:.76rem}
+.veh svg{width:38px;height:22px;margin-bottom:.4rem;color:var(--moss)}
+.veh.on{border-color:var(--forest);background:var(--cream)}
+.veh.dis{opacity:.4;pointer-events:none}
+.wsum{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.2rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.wsum p{font-size:.88rem;color:var(--muted);max-width:36ch}
+.wsum p b{color:var(--ink)}
+
+/* devon */
+.devon{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.dpics{position:relative;height:620px}
+.dpics img{position:absolute;object-fit:cover;border-radius:24px}
+.dpics .a{width:72%;height:80%;top:0;right:0}
+.dpics .b{width:52%;height:46%;bottom:0;left:0;border:10px solid var(--paper)}
+.dquote{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.2rem);font-style:italic;font-weight:300;line-height:1.25;margin:1.4rem 0;color:var(--forest)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0;border-top:1px solid var(--line);padding-top:1.6rem}
+.facts b{font-family:var(--serif);font-size:2.3rem;font-weight:400;display:block;line-height:1;color:var(--forest)}
+.facts span{font-size:.82rem;color:var(--muted)}
+
+/* reviews */
+.reviews{background:var(--forest2);color:var(--cream);overflow:hidden}
+.reviews .eyebrow{color:#a9c7a4}
+.rtrack{display:flex;gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 4vw 1rem;scrollbar-width:none}
+.rtrack::-webkit-scrollbar{display:none}
+.rev{flex:0 0 380px;scroll-snap-align:start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:1.8rem;display:flex;flex-direction:column;justify-content:space-between;min-height:290px}
+.rev h4{font-family:var(--serif);font-weight:400;font-size:1.3rem;margin:.6rem 0}
+.rev p{font-size:.92rem;opacity:.85}
+.rev footer{display:flex;align-items:center;gap:.7rem;margin-top:1.4rem;font-size:.82rem}
+.rev footer i{width:36px;height:36px;border-radius:50%;background:var(--cream);color:var(--forest);display:grid;place-items:center;font-style:normal;font-weight:800}
+.rev footer small{display:block;opacity:.6;font-size:.72rem}
+.rcta{display:flex;gap:.8rem;align-items:center}
+.reviews .rnav{display:flex}
+.reviews .rnav button{border-color:rgba(255,255,255,.25);color:var(--cream)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:1rem}
+.gal figure{position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;transition:1s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:.8rem;bottom:.8rem;font-size:.72rem;font-weight:700;color:#fff;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);padding:.3rem .7rem;border-radius:99px}
+.gal .w2{grid-column:span 2}.gal .h2{grid-row:span 2}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(6,16,11,.92);display:none;place-items:center;padding:4vw}
+#lb.open{display:grid}
+#lb img{max-height:86vh;border-radius:14px}
+#lb button{position:absolute;top:1.2rem;right:1.4rem;color:#fff;font-size:2rem}
+
+/* faq */
+.faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+details{border-bottom:1px solid var(--line);padding:1.3rem 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:var(--serif);font-size:1.35rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-size:1.4rem;transition:.3s;color:var(--moss)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:.8rem;max-width:60ch}
+
+/* final */
+.final{position:relative;color:#fff;padding:9rem 0;text-align:center;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;background:url(img/beach-bay.jpg) center/cover;z-index:-2}
+.final::after{content:"";position:absolute;inset:0;background:rgba(8,26,17,.55);z-index:-1}
+.final h2{font-size:clamp(2.6rem,6vw,5rem);max-width:16ch;margin:1rem auto 1.4rem}
+.final .eyebrow{color:#cfe3c8}
+.final .eyebrow::before{display:none}
+.final-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+footer.foot{background:var(--forest);color:rgba(244,239,228,.8);padding:4.5rem 0 2rem;font-size:.9rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot h5{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cream);margin-bottom:1rem}
+.foot li{list-style:none;margin:.45rem 0}
+.foot a:hover{color:#fff}
+.foot .logo b{color:var(--cream)}
+.foot .logo-mark{background:var(--cream);color:var(--forest)}
+.fbot{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12);font-size:.78rem;flex-wrap:wrap}
+
+.wa{position:fixed;right:22px;bottom:22px;z-index:40;width:60px;height:60px;border-radius:50%;background:#1f9d55;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:.3s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:30px;height:30px}
+.wa-tip{position:absolute;right:72px;background:var(--paper);color:var(--ink);font-size:.8rem;font-weight:700;padding:.5rem .8rem;border-radius:10px;white-space:nowrap;box-shadow:var(--shadow)}
+
+/* booking drawer */
+#bk{position:fixed;inset:0;z-index:80;pointer-events:none}
+#bk .shade{position:absolute;inset:0;background:rgba(6,16,11,.5);opacity:0;transition:.35s}
+#bk .panel{position:absolute;top:0;right:0;height:100%;width:min(520px,100%);background:var(--paper);transform:translateX(100%);transition:.45s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column}
+#bk.open{pointer-events:auto}
+#bk.open .shade{opacity:1}
+#bk.open .panel{transform:none}
+.bk-top{display:flex;align-items:center;gap:.8rem;padding:1rem 1.3rem;border-bottom:1px solid var(--line);background:var(--paper)}
+.bk-top button.back{display:flex;align-items:center;gap:.4rem;font-weight:700;font-size:.88rem;padding:.5rem .8rem;border-radius:99px;background:var(--cream)}
+.bk-top .prog{flex:1;display:flex;gap:4px}
+.bk-top .prog i{flex:1;height:4px;border-radius:99px;background:var(--line)}
+.bk-top .prog i.on{background:var(--forest)}
+.bk-top .x{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);font-size:1.1rem}
+.bk-body{flex:1;overflow:auto;padding:1.5rem 1.4rem 2rem}
+.bk-hero{display:flex;gap:1rem;align-items:center;margin-bottom:1.4rem}
+.bk-hero img{width:84px;height:84px;border-radius:16px;object-fit:cover}
+.bk-hero h3{font-size:1.5rem}
+.bk-hero small{color:var(--muted);font-size:.82rem}
+.bk-h{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--muted);margin:1.4rem 0 .7rem}
+.tsel{width:100%;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;background:#fff;font-weight:600}
+.cal{border:1px solid var(--line);border-radius:18px;padding:1rem;background:#fff}
+.cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:.7rem}
+.cal-h b{font-family:var(--serif);font-size:1.15rem;font-weight:500}
+.cal-h button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line)}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal-g span{font-size:.68rem;font-weight:700;color:var(--muted);padding:.3rem 0}
+.cal-g button{aspect-ratio:1;border-radius:10px;font-size:.86rem;font-weight:600;transition:.15s}
+.cal-g button:hover:not(:disabled){background:var(--cream)}
+.cal-g button:disabled{opacity:.25;cursor:default}
+.cal-g button.sel{background:var(--forest);color:var(--cream)}
+.cal-g button.low::after{content:"";display:block;width:4px;height:4px;border-radius:50%;background:var(--gold);margin:1px auto 0}
+.times{display:flex;gap:.5rem;flex-wrap:wrap}
+.times button{padding:.55rem .95rem;border-radius:99px;border:1px solid var(--line);font-weight:700;font-size:.85rem;background:#fff}
+.times button.on{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+.ctr{display:flex;justify-content:space-between;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.ctr b{display:block;font-size:.92rem}.ctr small{color:var(--muted);font-size:.76rem}
+.stepper{display:flex;align-items:center;gap:.8rem}
+.stepper button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);font-size:1.1rem;background:#fff}
+.stepper output{min-width:18px;text-align:center;font-weight:700}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.pick button{border:1.5px solid var(--line);border-radius:14px;padding:.75rem;text-align:left;font-size:.85rem;font-weight:700;background:#fff}
+.pick button small{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+.pick button.on{border-color:var(--forest);background:var(--cream)}
+.inp{width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;background:#fff;margin-bottom:.6rem;outline:none}
+.inp:focus{border-color:var(--forest)}
+.bk-foot{border-top:1px solid var(--line);padding:1rem 1.4rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--paper)}
+.bk-foot .tot{font-family:var(--serif);font-size:1.5rem;line-height:1}
+.bk-foot .tot small{display:block;font-family:var(--sans);font-size:.72rem;color:var(--muted);margin-top:.25rem}
+.sumrow{display:flex;justify-content:space-between;font-size:.9rem;padding:.45rem 0}
+.sumrow.t{font-weight:800;border-top:1px solid var(--line);margin-top:.4rem;padding-top:.8rem}
+.paybox{border:1px solid var(--line);border-radius:18px;padding:1rem;background:#fff}
+.card-vis{background:linear-gradient(135deg,#173d2c,#0e2a1e);color:var(--cream);border-radius:16px;padding:1.2rem;height:170px;display:flex;flex-direction:column;justify-content:space-between;margin-bottom:1rem;font-family:ui-monospace,monospace}
+.card-vis .num{font-size:1.15rem;letter-spacing:.12em}
+.card-vis .row{display:flex;justify-content:space-between;font-size:.75rem;opacity:.85}
+.done{text-align:center;padding:2rem 0}
+.done .ok{width:80px;height:80px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;margin:0 auto 1.2rem;font-size:2rem;animation:pop .5s}
+@keyframes pop{0%{transform:scale(0)}80%{transform:scale(1.1)}}
+.done h3{font-size:2rem;margin-bottom:.5rem}
+.ref{display:inline-block;margin:1rem 0;padding:.6rem 1rem;border-radius:12px;background:var(--cream);font-weight:800;letter-spacing:.08em}
+.demo-note{font-size:.74rem;color:var(--muted);background:var(--cream);border-radius:10px;padding:.6rem .8rem;margin-top:1rem}
+
+/* responsive */
+.pgrid>*,.mapgrid>*,.tgrid>*,.devon>*,.faqgrid>*,.cruise>*{min-width:0}
+
+@media(max-width:1100px){
+  .links{display:none}#burger{display:block}
+  .hero-quote{display:none}
+  .tours{grid-template-columns:1fr 1fr}
+  .tcard.feat{grid-column:span 2;grid-row:auto;min-height:520px}
+  .mapgrid,.pgrid,.tgrid,.devon,.faqgrid{grid-template-columns:1fr}
+  .mapbox,.pcard{position:relative;top:0}
+  .cruise{grid-template-columns:1fr}.cruise-img{min-height:420px}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  .sec{padding:4.5rem 0}
+  .strip-msg span.long{display:none}
+  .nav .btn-dark{display:none}
+  .hero{min-height:640px;height:auto;padding-top:7rem}
+  .hero h1{font-size:2.7rem}
+  .search{grid-template-columns:1fr 1fr;border-radius:20px}
+  .search .sf:first-child{grid-column:span 2}
+  .sf+.sf{border-left:0}
+  .search .btn{grid-column:span 2;padding:1rem}
+  .head{flex-direction:column;align-items:flex-start;gap:1rem}
+  .rnav{display:flex}
+  .tours{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;margin:0 -4vw;padding:0 4vw .5rem;scrollbar-width:none}
+  .tours::-webkit-scrollbar{display:none}
+  .tcard,.tcard.feat{flex:0 0 82%;min-height:460px;scroll-snap-align:start}
+  .tcard.feat h3{font-size:2rem}
+  .tcard.feat .feat-list{display:none}
+  .tcard.feat{min-height:520px}
+  .spots{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -4vw;padding:0 4vw .5rem;scrollbar-width:none}
+  .spots::-webkit-scrollbar{display:none}
+  .spot{flex:0 0 78%;grid-template-columns:1fr;scroll-snap-align:start;background:var(--paper);border-color:var(--line)}
+  .spot img{width:100%;height:170px}
+  .mapbox svg{max-height:52vh}
+  .stops{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -4vw;padding:0 4vw .4rem;scrollbar-width:none}
+  .stops::-webkit-scrollbar{display:none}
+  .stop{flex:0 0 66%;scroll-snap-align:start}
+  .pset{flex-direction:column}
+  .tpics{height:380px}
+  .wiz{padding:1.2rem}
+  .wtabs button{font-size:.78rem;padding:.6rem .3rem}
+  .vehicles{grid-template-columns:1fr 1fr 1fr;gap:.4rem}
+  .veh{padding:.6rem}.veh small{font-size:.66rem}
+  .frow.three{grid-template-columns:1fr 1fr}
+  .dpics{height:440px}
+  .facts b{font-size:1.8rem}
+  .rev{flex:0 0 84%}
+  .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -4vw;padding:0 4vw;scrollbar-width:none;grid-auto-rows:auto}
+  .gal::-webkit-scrollbar{display:none}
+  .gal figure{flex:0 0 72%;height:300px;scroll-snap-align:start}
+  .fgrid{grid-template-columns:1fr}
+  .wa{right:16px;bottom:16px}.wa-tip{display:none}
+  .final{padding:6rem 0}
+}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-msg"><i class="dot"></i><span><span data-i18n="strip">Cruise in port?</span> <span class="long" data-i18n="strip2">We plan your day around your all-aboard time.</span></span></div>
+    <div style="display:flex;align-items:center;gap:1rem">
+      <span style="opacity:.7">Website demo · preview only</span>
+      <div class="lang"><button class="on" data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+    </div>
+  </div>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo"><span class="logo-mark">DG</span><span><b>DG Tours</b><small>Dominica · Devon Greenaway</small></span></a>
+    <div class="links">
+      <a href="#tours" data-i18n="n1">Tours</a>
+      <a href="#map" data-i18n="n2">The Island</a>
+      <a href="#plan" data-i18n="n3">Plan your day</a>
+      <a href="#cruise" data-i18n="n4">Cruise</a>
+      <a href="#transfers" data-i18n="n5">Transfers</a>
+      <a href="#devon" data-i18n="n6">About</a>
+    </div>
+    <div class="nav-r">
+      <button class="btn btn-dark" onclick="openBk('fullday')" data-i18n="book">Book a tour</button>
+      <button id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div id="mmenu">
+  <button id="mclose" aria-label="Close">×</button>
+  <a href="#tours" data-i18n="n1">Tours</a><a href="#map" data-i18n="n2">The Island</a><a href="#plan" data-i18n="n3">Plan your day</a><a href="#cruise" data-i18n="n4">Cruise</a><a href="#transfers" data-i18n="n5">Transfers</a><a href="#devon" data-i18n="n6">About</a><a href="#reviews" data-i18n="n7">Reviews</a>
+  <button class="btn btn-light" style="margin-top:1rem;align-self:flex-start" onclick="closeMenu();openBk('fullday')" data-i18n="book">Book a tour</button>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <span class="hero-tag"><i class="dot"></i> <span data-i18n="htag">Private tours · Since 10+ years</span></span>
+    <h1 data-i18n="h1">Dominica, <em>the way locals</em> know it.</h1>
+    <p class="sub" data-i18n="hsub">Private tours, cruise excursions and airport transfers across the Nature Island — guided by Devon Greenaway, in English & French.</p>
+    <form class="search" onsubmit="event.preventDefault();openBk(document.getElementById('sTour').value,document.getElementById('sDate').value,+document.getElementById('sGuests').value)">
+      <div class="sf"><label data-i18n="sx">Experience</label>
+        <select id="sTour"></select></div>
+      <div class="sf"><label data-i18n="sd">Date</label><input type="date" id="sDate"></div>
+      <div class="sf"><label data-i18n="sg">Guests</label>
+        <select id="sGuests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6+ guests</option></select></div>
+      <button class="btn btn-dark" type="submit"><span data-i18n="check">Check availability</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="hero-quote">
+    <div class="stars">★★★★★</div>
+    <p>"He knows every single inch of the island and every person on all corners of it."</p>
+    <small>Edward J · TripAdvisor</small>
+  </div>
+  <div class="scroll-cue">Scroll</div>
+</header>
+
+<div class="ticker"><div class="ticker-in" id="ticker"></div></div>
+
+<!-- TOURS -->
+<section class="sec" id="tours">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="t_eb">Our tours</span><h2 data-i18n="t_h">Six ways to <em>see Dominica</em></h2></div>
+      <div style="display:flex;align-items:flex-end;gap:1.5rem;flex-wrap:wrap">
+        <p class="lead" style="max-width:38ch" data-i18n="t_p">Every tour is private — just you, your group and your guide. Mix and match stops, or let Devon plan it for you.</p>
+        <div class="rnav"><button onclick="rail('tourGrid',-1)">←</button><button onclick="rail('tourGrid',1)">→</button></div>
+      </div>
+    </div>
+    <div class="tours" id="tourGrid"></div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="sec mapsec" id="map">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="m_eb">The Nature Island</span><h2 data-i18n="m_h">From the Boiling Lake <em>to Scotts Head</em></h2></div>
+      <p class="lead" style="max-width:40ch" data-i18n="m_p">Tap a place on the map to see where it is. We pick you up anywhere on the island — cruise pier, hotel or airport.</p>
+    </div>
+    <div class="mapgrid">
+      <div class="mapbox reveal">
+        <svg id="islandSvg" viewBox="0 0 300 500" aria-label="Map of Dominica"></svg>
+        <div class="maplegend"><span><i></i>Places we visit</span><span><i style="background:var(--gold)"></i>Airport</span></div>
+      </div>
+      <div class="spots" id="spots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANNER -->
+<section class="sec planner" id="plan">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="p_eb">Plan your day</span>
+      <h2 style="margin-top:.9rem;max-width:16ch" data-i18n="p_h">Build your own <em>private tour</em></h2>
+      <p class="lead" style="margin-top:1rem" data-i18n="p_p">Pick the places you want to see. We'll show you a timeline for the day — and if you're on a cruise, whether you'll be back before all-aboard.</p>
+    </div>
+    <div class="pgrid">
+      <div>
+        <div class="pset">
+          <div class="pfield"><label data-i18n="p_start">Starting from</label>
+            <select id="pStart"><option value="roseau">Roseau cruise pier</option><option value="cabrits">Cabrits cruise pier (Portsmouth)</option><option value="hotel">My hotel / villa</option></select></div>
+          <div class="pfield"><label data-i18n="p_time">Pick-up time</label>
+            <select id="pTime"><option>07:30</option><option selected>08:00</option><option>08:30</option><option>09:00</option><option>10:00</option></select></div>
+          <div class="pfield"><label data-i18n="p_ship">All-aboard time (cruise)</label>
+            <select id="pShip"><option value="">Not on a cruise</option><option>15:30</option><option selected>16:30</option><option>17:30</option><option>18:30</option></select></div>
+        </div>
+        <div class="stops" id="stops"></div>
+      </div>
+      <aside class="pcard">
+        <h3 data-i18n="p_your">Your day</h3>
+        <div class="pstat"><span id="pCount">0 stops</span><span id="pHours">0 h</span></div>
+        <div class="bar" id="pBar"><span></span></div>
+        <div class="tl" id="pTl"><p class="empty">Choose a few places on the left to build your day.</p></div>
+        <div class="pnote" id="pNote" style="display:none"></div>
+        <button class="btn btn-dark" onclick="requestPlan()"><span data-i18n="p_req">Request this day</span> →</button>
+        <p class="fine">Times are approximate. Devon confirms the plan and price with you.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- CRUISE -->
+<section class="cruise" id="cruise">
+  <div class="cruise-img"><div class="tagl"><b data-i18n="c_tag">Roseau cruise port</b>Meet your guide right at the pier — look for the DG Tours sign.</div></div>
+  <div class="cruise-txt reveal">
+    <span class="eyebrow" data-i18n="c_eb">Cruise excursions</span>
+    <h2 style="margin-top:.9rem" data-i18n="c_h">In port for the day? <em>Make it count.</em></h2>
+    <p class="lead" style="margin-top:1rem" data-i18n="c_p">Skip the big bus. A private car, a local guide and a route built around your ship's schedule.</p>
+    <div class="steps">
+      <div class="step"><div><b data-i18n="c_s1">Tell us your ship & date</b><p data-i18n="c_s1p">Send your ship name and all-aboard time when you book.</p></div></div>
+      <div class="step"><div><b data-i18n="c_s2">We meet you at the pier</b><p data-i18n="c_s2p">Your driver waits with a name sign and calls you on the morning.</p></div></div>
+      <div class="step"><div><b data-i18n="c_s3">Back with time to spare</b><p data-i18n="c_s3p">We plan the stops so you're back at the ship relaxed — not rushing.</p></div></div>
+    </div>
+    <div class="ports"><span>Roseau</span><span>Cabrits · Portsmouth</span></div>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap"><button class="btn btn-dark" onclick="openBk('fullday')" data-i18n="c_btn">Book a cruise excursion</button><a class="btn btn-line" href="#plan" data-i18n="c_btn2">Plan my stops</a></div>
+  </div>
+</section>
+
+<!-- TRANSFERS -->
+<section class="sec trans" id="transfers">
+  <div class="wrap">
+    <div class="tgrid">
+      <div class="tpics reveal">
+        <img class="a" src="img/transfer-plane.jpg" alt="Plane landing on a Caribbean island">
+        <img class="b" src="img/transfer-car.jpg" alt="Private SUV">
+        <div class="sign"><small>Welcome to Dominica</small>Mr & Mrs Smith</div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="tr_eb">Airport transfers</span>
+        <h2 style="margin:.9rem 0 1rem" data-i18n="tr_h">Landed at Douglas-Charles? <em>We're waiting.</em></h2>
+        <p class="lead" style="margin-bottom:1.8rem" data-i18n="tr_p">Clean, comfortable cars and minivans with drivers in Roseau, Marigot and Berekua. Your driver meets you with a name sign.</p>
+        <div class="wiz">
+          <div class="wtabs" id="wTabs"><button class="on" data-t="arr">Arrival</button><button data-t="dep">Departure</button><button data-t="rt">Round trip</button></div>
+          <div class="route">
+            <div class="fbox"><label id="wFromL">From</label><select id="wFrom"></select></div>
+            <button class="swap" id="wSwap" aria-label="Swap">⇄</button>
+            <div class="fbox"><label id="wToL">To</label><select id="wTo"></select></div>
+          </div>
+          <div class="frow three">
+            <div class="fbox"><label>Date</label><input type="date" id="wDate"></div>
+            <div class="fbox"><label>Time</label><input type="time" id="wTime" value="14:30"></div>
+            <div class="fbox"><label>Flight no.</label><input id="wFlight" placeholder="e.g. AA 1234"></div>
+          </div>
+          <div class="frow">
+            <div class="fbox"><label>Passengers</label><select id="wPax"></select></div>
+            <div class="fbox"><label>Suitcases</label><select id="wBags"></select></div>
+          </div>
+          <div class="vehicles" id="wVeh"></div>
+          <div class="wsum"><p id="wSum"></p><button class="btn btn-dark" onclick="sendTransfer()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg> Request on WhatsApp</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEVON -->
+<section class="sec" id="devon">
+  <div class="wrap devon">
+    <div class="dpics reveal">
+      <img class="a" src="img/devon-shirt.jpg" alt="Devon Greenaway on a boat tour">
+      <img class="b" src="img/devon-selfie.jpg" alt="Devon with a group of guests">
+    </div>
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="d_eb">Meet your guide</span>
+      <h2 style="margin-top:.9rem" data-i18n="d_h">Hi, I'm <em>Devon.</em></h2>
+      <p class="dquote">"You first arrive as a tourist, and you leave forever a friend."</p>
+      <p class="lead" data-i18n="d_p">I'm a full-time professional tour guide from Dominica, and I've been showing people my island for over a decade. Let's hike, swim under waterfalls, see unbelievable nature and wildlife — and meet the beautiful people of Dominica.</p>
+      <div class="facts">
+        <div><b>10+</b><span data-i18n="d_f1">years guiding</span></div>
+        <div><b>EN · FR</b><span data-i18n="d_f2">languages</span></div>
+        <div><b>100%</b><span data-i18n="d_f3">private tours</span></div>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap"><button class="btn btn-dark" onclick="openBk('fullday')" data-i18n="d_btn">Tour with Devon</button><a class="btn btn-line" href="https://wa.me/17673177238" target="_blank" rel="noopener">WhatsApp Devon</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="r_eb">Guest reviews</span><h2 data-i18n="r_h">What our guests <em>say</em></h2></div>
+      <div class="rcta"><div class="rnav"><button onclick="rail('revTrack',-1)">←</button><button onclick="rail('revTrack',1)">→</button></div><a class="btn btn-light" href="https://www.tripadvisor.com/Attraction_Review-g667237-d20368142-Reviews-Devon_Greenaway-Portsmouth_Saint_John_Parish_Dominica.html" target="_blank" rel="noopener">All reviews on TripAdvisor</a></div>
+    </div>
+  </div>
+  <div class="rtrack" id="revTrack"></div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="eyebrow" data-i18n="g_eb">On tour</span><h2 data-i18n="g_h">Days out <em>with DG Tours</em></h2></div>
+      <a class="btn btn-line" href="https://www.instagram.com/dg_tours/" target="_blank" rel="noopener">@dg_tours on Instagram</a>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+<div id="lb"><button aria-label="Close">×</button><img alt=""></div>
+
+<!-- FAQ -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap faqgrid">
+    <div class="reveal"><span class="eyebrow">FAQ</span><h2 style="margin-top:.9rem" data-i18n="f_h">Good to <em>know</em></h2><p class="lead" style="margin-top:1rem">Can't find your answer? Message us on WhatsApp — we usually reply the same day.</p></div>
+    <div class="reveal">
+      <details open><summary>Are your Dominica tours private?</summary><p>Yes. All our tours are private, giving you your own guide and the freedom to explore Dominica at your own pace.</p></details>
+      <details><summary>Can you create a personalised tour?</summary><p>Absolutely. Tell us what you'd like to see — or use the planner above — and we'll build a private experience around your interests and schedule.</p></details>
+      <details><summary>Do you offer family and corporate tours?</summary><p>Yes. We welcome families, private groups and corporate visitors, with tours tailored to suit your group.</p></details>
+      <details><summary>I'm on a cruise. Will I be back in time?</summary><p>Tell us your ship and all-aboard time when you book. We plan the route around it and meet you right at the pier.</p></details>
+      <details><summary>Do you speak French?</summary><p>Oui ! Devon guides in both English and French.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="z_eb">Your day in Dominica</span>
+    <h2 data-i18n="z_h">Waterfalls, rainforest <em>& a friend on the island.</em></h2>
+    <div class="final-btns"><button class="btn btn-light" onclick="openBk('fullday')" data-i18n="book">Book a tour</button><a class="btn btn-line" href="https://wa.me/17673177238" target="_blank" rel="noopener">WhatsApp us</a></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="#top"><span class="logo-mark">DG</span><span><b>DG Tours</b><small style="color:rgba(244,239,228,.6)">Dominica · Devon Greenaway</small></span></a>
+        <p style="margin-top:1.2rem;max-width:34ch">Private tours, cruise excursions and airport transfers across Dominica, the Nature Island of the Caribbean.</p></div>
+      <div><h5>Explore</h5><ul><li><a href="#tours">Tours</a></li><li><a href="#plan">Plan your day</a></li><li><a href="#cruise">Cruise excursions</a></li><li><a href="#transfers">Airport transfers</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="tel:+17673177238">+1 767-317-7238</a></li><li><a href="mailto:dgtours767@gmail.com">dgtours767@gmail.com</a></li><li>Portsmouth, St John Parish, Dominica</li></ul></div>
+      <div><h5>Follow</h5><ul><li><a href="https://www.instagram.com/dg_tours/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/dgtoursdominica" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tripadvisor.com/Attraction_Review-g667237-d20368142-Reviews-Devon_Greenaway-Portsmouth_Saint_John_Parish_Dominica.html" target="_blank" rel="noopener">TripAdvisor</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 DG Tours Dominica</span><span>Website demo designed by Samee</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/17673177238" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="wa-tip">Chat with Devon</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<!-- BOOKING DRAWER -->
+<div id="bk" aria-hidden="true">
+  <div class="shade" onclick="closeBk()"></div>
+  <div class="panel">
+    <div class="bk-top">
+      <button class="back" id="bkBack">← <span>Back</span></button>
+      <div class="prog"><i></i><i></i><i></i></div>
+      <button class="x" onclick="closeBk()" aria-label="Close">×</button>
+    </div>
+    <div class="bk-body" id="bkBody"></div>
+    <div class="bk-foot" id="bkFoot"><div class="tot" id="bkTot"></div><button class="btn btn-dark" id="bkNext">Continue</button></div>
+  </div>
+</div>
+
+<script>
+/* ---------- DATA ---------- */
+const TOURS=[
+ {id:'fullday',name:'Full-Day Private Tour',img:'img/tour-fullday.jpg',dur:'8 hours',price:200,feat:true,
+  desc:"Dominica's greatest hits, at your own pace. Hike, swim, kayak, chase waterfalls and go birdwatching — just tell your guide what you'd like to do.",
+  incl:['Trafalgar Falls','Emerald Pool','Swimming','Kayaking','Birdwatching','Local lunch stop']},
+ {id:'southeast',name:'South East Tour',img:'img/tour-southeast.jpg',dur:'Half / full day',desc:'Scotts Head, Champagne Reef and the wild southern coastline where the Caribbean meets the Atlantic.'},
+ {id:'roseau',name:'Roseau Valley Tour',img:'img/tour-roseau.jpg',dur:'Half day',desc:'Swim through Titou Gorge, see Trafalgar Falls and soak in the valley\u2019s natural hot springs.'},
+ {id:'kalinago',name:'Kalinago Territory Tour',img:'img/tour-kalinago.jpg',dur:'Full day',desc:'Visit the home of the Kalinago people on the east coast — culture, crafts and cassava bread.'},
+ {id:'northwest',name:'North West Tour',img:'img/tour-northwest.jpg',dur:'Half day',desc:'Row up the Indian River under giant bwa mang roots, then explore Portsmouth and the Cabrits.'},
+ {id:'zipline',name:'Zipline & Waterfalls',img:'img/tour-zipline.jpg',dur:'Half day',desc:'Fly over the rainforest canopy, then cool off in a waterfall pool. Our most adventurous day out.'}
+];
+const SPOTS=[
+ {id:'boiling',name:'Boiling Lake',where:'Morne Trois Pitons',img:'img/spot-boiling.jpg',lon:-61.300,lat:15.318,d:"The world's second-largest boiling lake, reached on a full-day hike through the Valley of Desolation."},
+ {id:'trafalgar',name:'Trafalgar Falls',where:'Roseau Valley',img:'img/tour-fullday.jpg',lon:-61.340,lat:15.318,d:'Twin waterfalls — "Mother" and "Father" — a short walk from the road.'},
+ {id:'titou',name:'Titou Gorge',where:'Laudat',img:'img/tour-roseau.jpg',lon:-61.322,lat:15.330,d:'Swim through a narrow volcanic gorge to a hidden waterfall.'},
+ {id:'emerald',name:'Emerald Pool',where:'Central rainforest',img:'img/spot-emerald.jpg',lon:-61.312,lat:15.398,d:'An easy rainforest trail to a waterfall falling into a green pool.'},
+ {id:'freshwater',name:'Freshwater Lake',where:'Morne Trois Pitons',img:'img/spot-freshwater.jpg',lon:-61.305,lat:15.345,d:"Dominica's largest lake, high in the mountains — often wrapped in mist."},
+ {id:'kalinago',name:'Kalinago Territory',where:'East coast',img:'img/tour-kalinago.jpg',lon:-61.262,lat:15.495,d:'Home of the Kalinago people — the Caribbean\u2019s indigenous community.'},
+ {id:'indian',name:'Indian River',where:'Portsmouth',img:'img/tour-northwest.jpg',lon:-61.452,lat:15.567,d:'A rowed boat trip through mangroves and twisted bwa mang roots.'},
+ {id:'champagne',name:'Champagne Reef',where:'South west coast',img:'img/spot-reef.jpg',lon:-61.372,lat:15.247,d:'Snorkel through warm bubbles rising from the volcanic seabed.'},
+ {id:'scotts',name:'Scotts Head',where:'Southern tip',img:'img/tour-southeast.jpg',lon:-61.378,lat:15.207,d:'Where the calm Caribbean meets the rough Atlantic — the best view in the south.'},
+ {id:'whales',name:'Whale watching',where:'Off the west coast',img:'img/spot-whale.jpg',lon:-61.470,lat:15.330,sea:true,d:'Dominica is famous for its resident sperm whales, seen off the west coast.'}
+];
+const STOPS=[
+ {id:'trafalgar',n:'Trafalgar Falls',h:1.25,r:'s',img:'img/tour-fullday.jpg'},
+ {id:'titou',n:'Titou Gorge swim',h:1,r:'s',img:'img/tour-roseau.jpg'},
+ {id:'springs',n:'Hot springs soak',h:1.25,r:'s',img:'img/spot-pool.jpg'},
+ {id:'botanic',n:'Botanical Garden & Morne Bruce',h:.75,r:'s',img:'img/lake-mountain.jpg'},
+ {id:'freshwater',n:'Freshwater Lake',h:1,r:'s',img:'img/spot-freshwater.jpg'},
+ {id:'champagne',n:'Champagne Reef snorkel',h:1.5,r:'s',img:'img/spot-reef.jpg'},
+ {id:'scotts',n:'Scotts Head viewpoint',h:.75,r:'s',img:'img/tour-southeast.jpg'},
+ {id:'emerald',n:'Emerald Pool',h:1.25,r:'c',img:'img/spot-emerald.jpg'},
+ {id:'lunch',n:'Local Creole lunch',h:1,r:'x',img:'img/g-sunset.jpg'},
+ {id:'kalinago',n:'Kalinago Territory',h:1.75,r:'e',img:'img/tour-kalinago.jpg'},
+ {id:'indian',n:'Indian River boat',h:1.5,r:'n',img:'img/tour-northwest.jpg'},
+ {id:'beach',n:'Beach time',h:1.25,r:'n',img:'img/beach-bay.jpg'}
+];
+const REVIEWS=[
+ {n:'Vivian G',t:"Fantastic tour of Nature's Island",p:'Devon welcomed accommodating me on such short notice… Red Rock, the Chocolate Factory, the Kalinago Territory and a finale at Emerald Pool. My tour exceeded my expectation.'},
+ {n:'Cary C',t:'Very knowledgeable and trustworthy',p:'He knows the best parts of the island. After the first day, we were sure to book him for more excursions. We highly recommend him.'},
+ {n:'Edward J',t:'Best week ever in Dominica',p:'He knows every single inch of the island and every person on all corners of the island! He makes the excursions fun and knows where to stop for great photos and great food.'},
+ {n:'Konstantin I',t:'The most beautiful places in a few hours',p:'Devon took us to all places we wanted to see. Great for people who like a fast-paced tour with great views, waterfalls and great local food!'},
+ {n:'martinO',t:'A perfect day on Dominica',p:'When our cruise ship was in harbour he called to tell us where the driver stands, so it was easy to find him. The day was our best day on the whole cruise!'},
+ {n:'Doug A',t:'Great time touring Dominica',p:'We visited on a cruise and chose DG Tours as our guide for the day. Picked up promptly and a great, friendly guide. Many different itineraries to pick and choose from.'},
+ {n:'Shenelle S',t:'True sample of an excellent tour guide',p:'Made our stay welcoming, a home away from home. Very knowledgeable and down to earth. We will definitely be going the DG Tours way on our next visit.'},
+ {n:'robert z',t:'Just perfect',p:'Trafalgar, Freshwater Lake, hot springs — very knowledgeable and pleasant. Outstanding service, excellent communication, punctual. Highly recommended.'}
+];
+const GAL=[
+ {s:'img/g-boat-group.jpg',c:'Boat day on the west coast',k:'w2 h2'},
+ {s:'img/devon-selfie.jpg',c:'Sunset trip with guests',k:'w2'},
+ {s:'img/g-kayaks.jpg',c:'Kayaks ready'},
+ {s:'img/g-birding.jpg',c:'Birdwatching group'},
+ {s:'img/beach-cliff.jpg',c:'North-east coast',k:'w2'},
+ {s:'img/g-sunset.jpg',c:'Caribbean sunset'},
+ {s:'img/lake-mist.jpg',c:'Freshwater Lake'}
+];
+
+/* ---------- I18N (key strings) ---------- */
+const FR={strip:'Escale en croisière ?',strip2:'Nous organisons votre journée selon l’heure de retour à bord.',n1:'Excursions',n2:'L’île',n3:'Votre journée',n4:'Croisière',n5:'Transferts',n6:'À propos',n7:'Avis',book:'Réserver',htag:'Excursions privées · Plus de 10 ans',
+ h1:'La Dominique, <em>comme les locaux</em> la connaissent.',hsub:'Excursions privées, escales de croisière et transferts aéroport sur l’Île Nature — avec Devon Greenaway, en anglais et en français.',
+ sx:'Excursion',sd:'Date',sg:'Personnes',check:'Voir les disponibilités',t_eb:'Nos excursions',t_h:'Six façons de <em>découvrir la Dominique</em>',t_p:'Chaque excursion est privée — vous, votre groupe et votre guide.',
+ m_eb:'L’Île Nature',m_h:'Du Boiling Lake <em>à Scotts Head</em>',m_p:'Touchez un lieu sur la carte. Nous venons vous chercher partout sur l’île.',
+ p_eb:'Votre journée',p_h:'Créez votre <em>excursion privée</em>',p_p:'Choisissez les lieux à visiter. Nous affichons le programme de la journée — et, en croisière, si vous serez rentré à temps.',p_start:'Départ',p_time:'Heure de prise en charge',p_ship:'Retour à bord (croisière)',p_your:'Votre journée',p_req:'Demander cette journée',
+ c_tag:'Port de croisière de Roseau',c_eb:'Escales de croisière',c_h:'En escale pour la journée ? <em>Profitez-en.</em>',c_p:'Oubliez le grand bus : une voiture privée, un guide local et un itinéraire adapté à votre navire.',c_s1:'Indiquez votre navire et la date',c_s1p:'Envoyez le nom du navire et l’heure de retour à bord.',c_s2:'Accueil au quai',c_s2p:'Votre chauffeur vous attend avec une pancarte à votre nom.',c_s3:'Retour sans stress',c_s3p:'Nous planifions les arrêts pour un retour au navire détendu.',c_btn:'Réserver une escale',c_btn2:'Planifier mes arrêts',
+ tr_eb:'Transferts aéroport',tr_h:'Arrivé à Douglas-Charles ? <em>On vous attend.</em>',tr_p:'Voitures et minibus confortables, chauffeurs à Roseau, Marigot et Berekua.',
+ d_eb:'Votre guide',d_h:'Bonjour, je suis <em>Devon.</em>',d_p:'Guide professionnel à plein temps en Dominique depuis plus de dix ans. Randonnées, cascades, nature et rencontres avec les Dominiquais.',d_f1:'ans de guide',d_f2:'langues',d_f3:'excursions privées',d_btn:'Partir avec Devon',
+ r_eb:'Avis clients',r_h:'Ce que disent <em>nos clients</em>',g_eb:'En excursion',g_h:'Nos journées <em>avec DG Tours</em>',f_h:'Bon à <em>savoir</em>',z_eb:'Votre journée en Dominique',z_h:'Cascades, forêt tropicale <em>& un ami sur l’île.</em>'};
+const EN={};
+document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(!(k in EN))EN[k]=e.innerHTML});
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x===b));
+  const L=b.dataset.lang==='fr'?FR:EN;document.documentElement.lang=b.dataset.lang;
+  document.querySelectorAll('[data-i18n]').forEach(e=>{const v=L[e.dataset.i18n];if(v)e.innerHTML=v});
+});
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const fmt=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const today=new Date();today.setHours(0,0,0,0);
+const tmr=new Date(today);tmr.setDate(tmr.getDate()+1);
+function rail(id,dir){const el=document.getElementById(id);el.scrollBy({left:dir*el.clientWidth*.8,behavior:'smooth'})}
+
+/* nav */
+addEventListener('scroll',()=>$('#nav').classList.toggle('scd',scrollY>40));
+const mm=$('#mmenu');$('#burger').onclick=()=>mm.classList.add('open');
+function closeMenu(){mm.classList.remove('open')}
+$('#mclose').onclick=closeMenu;mm.querySelectorAll('a').forEach(a=>a.onclick=closeMenu);
+
+/* hero search */
+$('#sTour').innerHTML=TOURS.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');
+$('#sDate').value=fmt(tmr);$('#sDate').min=fmt(tmr);
+
+/* ticker */
+const tk=['Trafalgar Falls','Titou Gorge','Emerald Pool','Boiling Lake','Kalinago Territory','Indian River','Champagne Reef','Scotts Head','Freshwater Lake','Sperm whales'];
+$('#ticker').innerHTML=(tk.map(x=>`<span>${x}</span>`).join('')).repeat(2);
+
+/* tours */
+$('#tourGrid').innerHTML=TOURS.map(t=>`
+ <article class="tcard ${t.feat?'feat':''} reveal" onclick="openBk('${t.id}')">
+  <img src="${t.img}" alt="${t.name}" loading="lazy">
+  ${t.feat?'<span class="badge">Most booked</span>':''}
+  <div class="tbody">
+   <div class="tmeta"><span class="chip">${t.dur}</span><span class="chip">Private</span></div>
+   <h3>${t.name}</h3><p>${t.desc}</p>
+   ${t.incl?`<div class="feat-list">${t.incl.map(i=>`<span>${i}</span>`).join('')}</div>`:''}
+   <div class="tfoot">${t.price?`<div class="price">$${t.price}<small>per adult</small></div>`:`<div class="ask">Price on request</div>`}<span class="tgo">↗</span></div>
+  </div>
+ </article>`).join('');
+
+/* ---------- MAP ---------- */
+const OUT=[[-61.472,15.635],[-61.440,15.632],[-61.405,15.612],[-61.372,15.598],[-61.335,15.590],[-61.300,15.570],[-61.276,15.545],[-61.262,15.515],[-61.252,15.480],[-61.250,15.440],[-61.246,15.400],[-61.254,15.360],[-61.268,15.318],[-61.288,15.270],[-61.312,15.238],[-61.340,15.215],[-61.372,15.200],[-61.383,15.215],[-61.372,15.240],[-61.383,15.275],[-61.392,15.305],[-61.396,15.345],[-61.412,15.385],[-61.430,15.420],[-61.452,15.462],[-61.462,15.505],[-61.468,15.545],[-61.480,15.575],[-61.488,15.600]];
+const X=lon=>(lon+61.52)*1000*1.0+0, Y=lat=>(15.66-lat)*1000*1.0;
+function smooth(pts){let d=`M${pts[0][0]},${pts[0][1]}`;const n=pts.length;for(let i=0;i<n;i++){const p0=pts[(i-1+n)%n],p1=pts[i],p2=pts[(i+1)%n],p3=pts[(i+2)%n];
+ const c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];d+=`C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`}return d+'Z'}
+(function drawMap(){
+ const svg=$('#islandSvg');const pts=OUT.map(([lo,la])=>[X(lo),Y(la)]);
+ let s='<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#b8cbb0" stroke-width=".6"/></pattern></defs><g class="sea-lines">';
+ for(let i=1;i<=4;i++){s+=`<path d="${smooth(pts.map(([x,y])=>[150+(x-150)*(1+i*.07),250+(y-250)*(1+i*.045)]))}" opacity="${.8-i*.15}"/>`}
+ s+=`</g><path class="island-shadow" d="${smooth(pts.map(([x,y])=>[x+4,y+5]))}"/><path class="island" d="${smooth(pts)}"/>`;
+ // mountain spine hatch
+ s+=`<path d="${smooth([[X(-61.40),Y(15.58)],[X(-61.33),Y(15.52)],[X(-61.31),Y(15.42)],[X(-61.30),Y(15.33)],[X(-61.33),Y(15.27)],[X(-61.35),Y(15.30)],[X(-61.35),Y(15.40)],[X(-61.37),Y(15.50)],[X(-61.43),Y(15.58)]])}" fill="url(#hatch)" opacity=".9"/>`;
+ s+=`<text class="compass" x="262" y="40">N ↑</text><text class="compass" x="18" y="300" transform="rotate(-90 18 300)">Caribbean Sea</text><text class="compass" x="290" y="330" transform="rotate(90 290 330)">Atlantic Ocean</text>`;
+ const all=[...SPOTS,{id:'airport',name:'Douglas-Charles Airport',lon:-61.300,lat:15.547,air:true},{id:'roseau-town',name:'Roseau',lon:-61.389,lat:15.301,town:true},{id:'portsmouth',name:'Portsmouth',lon:-61.459,lat:15.578,town:true}];
+ all.forEach(p=>{const x=X(p.lon),y=Y(p.lat);
+  if(p.town){s+=`<g class="pin" data-id="${p.id}"><rect x="${x-3}" y="${y-3}" width="6" height="6" fill="var(--ink)" transform="rotate(45 ${x} ${y})"/><text x="${x-8}" y="${y+3}" text-anchor="end">${p.name}</text></g>`;return}
+  const L={trafalgar:1,titou:1,airport:1,kalinago:1,boiling:0,freshwater:0};const right=(p.id in L)?!L[p.id]:!(x<150&&!p.sea);
+  s+=`<g class="pin ${p.air?'air':''}" data-id="${p.id}"><circle class="p" cx="${x}" cy="${y}" r="6"/><circle class="c" cx="${x}" cy="${y}" r="5.5"/><text x="${x+(right?9:-9)}" y="${y+3}" text-anchor="${right?'start':'end'}">${p.name}</text></g>`});
+ svg.innerHTML=s;
+ svg.querySelectorAll('.pin').forEach(g=>g.addEventListener('click',()=>selSpot(g.dataset.id,true)));
+})();
+$('#spots').innerHTML=SPOTS.map(p=>`<div class="spot reveal" data-id="${p.id}"><img src="${p.img}" alt="${p.name}" loading="lazy"><div><span class="where">${p.where}</span><h3>${p.name}</h3><p>${p.d}</p></div></div>`).join('');
+document.querySelectorAll('.spot').forEach(el=>{el.addEventListener('mouseenter',()=>selSpot(el.dataset.id));el.addEventListener('click',()=>selSpot(el.dataset.id))});
+function selSpot(id,scroll){document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',p.dataset.id===id));
+ document.querySelectorAll('.spot').forEach(s=>{const on=s.dataset.id===id;s.classList.toggle('on',on);if(on&&scroll){const c=$('#spots');if(c.scrollWidth>c.clientWidth+5)c.scrollTo({left:s.offsetLeft-c.offsetLeft-16,behavior:'smooth'});else s.scrollIntoView({behavior:'smooth',block:'nearest'})}})}
+selSpot('trafalgar');
+
+/* ---------- PLANNER ---------- */
+const sel=new Set(['trafalgar','emerald','lunch']);
+$('#stops').innerHTML=STOPS.map(s=>`<button class="stop" data-id="${s.id}"><img src="${s.img}" alt=""><span><b>${s.n}</b><small>~${s.h<1?Math.round(s.h*60)+' min':s.h+' h'}</small></span><span class="tick">✓</span></button>`).join('');
+document.querySelectorAll('.stop').forEach(b=>b.onclick=()=>{const id=b.dataset.id;sel.has(id)?sel.delete(id):sel.add(id);renderPlan()});
+['#pStart','#pTime','#pShip'].forEach(i=>$(i).onchange=renderPlan);
+const t2m=t=>{const[a,b]=t.split(':');return +a*60+ +b},m2t=m=>`${String(Math.floor(m/60)%24).padStart(2,'0')}:${String(Math.round(m%60)).padStart(2,'0')}`;
+const REG={roseau:'s',cabrits:'n',hotel:'s'};
+function renderPlan(){
+ document.querySelectorAll('.stop').forEach(b=>b.classList.toggle('sel',sel.has(b.dataset.id)));
+ const order=['n','e','c','s','x'];const start=$('#pStart').value;
+ let list=STOPS.filter(s=>sel.has(s.id));
+ // order: from north start go n->e->c->s ; from south go s->c->e->n ; lunch in middle
+ const seq=REG[start]==='n'?['n','e','c','s']:['s','c','e','n'];
+ const lunch=list.find(s=>s.r==='x');list=list.filter(s=>s.r!=='x').sort((a,b)=>seq.indexOf(a.r)-seq.indexOf(b.r));
+ if(lunch)list.splice(Math.ceil(list.length/2),0,lunch);
+ let t=t2m($('#pTime').value);const startT=t;let prev=REG[start];let rows=[`<div class="tl-item"><time>${m2t(t)}</time><i></i><span>Pick-up · ${$('#pStart').selectedOptions[0].text}</span></div>`];
+ list.forEach(s=>{const reg=s.r==='x'?prev:s.r;const far=(prev==='n'&&reg==='s')||(prev==='s'&&reg==='n');const drive=far?95:(prev===reg?20:45);t+=drive;rows.push(`<div class="tl-item"><time>${m2t(t)}</time><i></i><span>${s.n}</span></div>`);t+=s.h*60;prev=reg});
+ const back=REG[start]===prev?25:(((REG[start]==='n'&&prev==='s')||(REG[start]==='s'&&prev==='n'))?95:45);
+ if(list.length){t+=back;rows.push(`<div class="tl-item end"><time>${m2t(t)}</time><i></i><span>Back at ${start==='hotel'?'your hotel':'the pier'}</span></div>`)}
+ $('#pTl').innerHTML=list.length?rows.join(''):'<p class="empty">Choose a few places on the left to build your day.</p>';
+ const hrs=(t-startT)/60;$('#pCount').textContent=`${list.length} stop${list.length===1?'':'s'}`;$('#pHours').textContent=list.length?`≈ ${hrs.toFixed(1)} h`:'0 h';
+ const ship=$('#pShip').value;const limit=ship?t2m(ship)-30-startT:9*60;const pct=Math.min(100,(t-startT)/limit*100);
+ const bar=$('#pBar');bar.querySelector('span').style.width=(list.length?pct:0)+'%';
+ const note=$('#pNote');
+ if(!list.length){note.style.display='none';bar.classList.remove('over');return}
+ note.style.display='block';
+ if(ship){const spare=t2m(ship)-t;bar.classList.toggle('over',spare<30);
+  note.className='pnote'+(spare<30?' warn':'');
+  note.innerHTML=spare>=30?`✓ Back ${m2t(t)} — <b>${Math.floor(spare/60)}h ${spare%60}m</b> before all-aboard (${ship}).`:`⚠ Tight: back around ${m2t(t)}, all-aboard is ${ship}. Remove a stop or start earlier.`}
+ else{bar.classList.toggle('over',hrs>9);note.className='pnote'+(hrs>9?' warn':'');note.innerHTML=hrs>9?'⚠ That\u2019s a long day — consider splitting it over two days.':`✓ A comfortable ${hrs.toFixed(1)}-hour day.`}
+}
+renderPlan();
+function requestPlan(){if(!sel.size){alert('Pick at least one place first');return}
+ const names=STOPS.filter(s=>sel.has(s.id)).map(s=>s.n);openBk('custom',null,2,names)}
+
+/* ---------- TRANSFERS ---------- */
+const AIR='Douglas-Charles Airport (DOM)';
+const AREAS=['Roseau','Portsmouth','Calibishie','Marigot','Castle Bruce','Soufrière / Scotts Head','Berekua (Grand Bay)','Mero / Salisbury'];
+let wMode='arr',wVeh='car';
+function wFill(){const from=$('#wFrom'),to=$('#wTo');
+ const air=`<option>${AIR}</option>`,areas=AREAS.map(a=>`<option>${a}</option>`).join('');
+ if(wMode==='dep'){from.innerHTML=areas;to.innerHTML=air}else{from.innerHTML=air;to.innerHTML=areas}
+ $('#wToL').textContent=wMode==='rt'?'To (and back)':'To';wSum()}
+$('#wTabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('#wTabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));wMode=b.dataset.t;wFill()});
+$('#wSwap').onclick=()=>{$('#wTabs').querySelector(`[data-t="${wMode==='dep'?'arr':'dep'}"]`).click()};
+$('#wPax').innerHTML=[...Array(12)].map((_,i)=>`<option ${i===1?'selected':''}>${i+1}</option>`).join('');
+$('#wBags').innerHTML=[...Array(13)].map((_,i)=>`<option ${i===2?'selected':''}>${i}</option>`).join('');
+$('#wDate').value=fmt(tmr);$('#wDate').min=fmt(tmr);
+const VEH=[{id:'car',n:'Car',c:'Up to 3 guests',max:3,svg:'<path d="M3 14l2-5h14l2 5v4H3z M6 18v2M18 18v2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="15" r="1.3" fill="currentColor"/><circle cx="17" cy="15" r="1.3" fill="currentColor"/>'},
+ {id:'suv',n:'SUV',c:'Up to 6 guests',max:6,svg:'<path d="M2 15l2-6h13l4 3v5H2z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="17" r="1.6" fill="currentColor"/><circle cx="17" cy="17" r="1.6" fill="currentColor"/>'},
+ {id:'van',n:'Minivan',c:'Up to 12 guests',max:12,svg:'<path d="M2 7h14l5 4v6H2z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="17" r="1.6" fill="currentColor"/><circle cx="17" cy="17" r="1.6" fill="currentColor"/>'}];
+function wVehRender(){const pax=+$('#wPax').value;if(VEH.find(v=>v.id===wVeh).max<pax)wVeh=VEH.find(v=>v.max>=pax).id;
+ $('#wVeh').innerHTML=VEH.map(v=>`<button class="veh ${v.id===wVeh?'on':''} ${v.max<pax?'dis':''}" data-v="${v.id}"><svg viewBox="0 0 24 22">${v.svg}</svg><b>${v.n}</b><small>${v.c}</small></button>`).join('');
+ $('#wVeh').querySelectorAll('.veh').forEach(b=>b.onclick=()=>{wVeh=b.dataset.v;wVehRender();wSum()})}
+['#wPax','#wFrom','#wTo','#wDate','#wTime','#wFlight','#wBags'].forEach(i=>$(i).addEventListener('input',()=>{wVehRender();wSum()}));
+function wSum(){const d=new Date($('#wDate').value+'T00:00');const ds=isNaN(d)?'':d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+ $('#wSum').innerHTML=`<b>${$('#wFrom').value} → ${$('#wTo').value}</b>${wMode==='rt'?' & back':''}<br>${ds} · ${$('#wTime').value} · ${$('#wPax').value} guests · ${VEH.find(v=>v.id===wVeh).n}. Fixed price confirmed by DG Tours.`}
+function sendTransfer(){const m=`Hello DG Tours! I'd like to book an airport transfer:%0A• ${wMode==='arr'?'Arrival':wMode==='dep'?'Departure':'Round trip'}: ${$('#wFrom').value} → ${$('#wTo').value}%0A• Date: ${$('#wDate').value} at ${$('#wTime').value}%0A• Flight: ${$('#wFlight').value||'-'}%0A• Guests: ${$('#wPax').value}, suitcases: ${$('#wBags').value}%0A• Vehicle: ${VEH.find(v=>v.id===wVeh).n}`;
+ window.open('https://wa.me/17673177238?text='+m.replace(/ /g,'%20'),'_blank')}
+wFill();wVehRender();wSum();
+
+/* reviews */
+$('#revTrack').innerHTML=REVIEWS.map(r=>`<article class="rev"><div><div class="stars">★★★★★</div><h4>"${r.t}"</h4><p>${r.p}</p></div><footer><i>${r.n[0]}</i><span>${r.n}<small>Verified · TripAdvisor</small></span></footer></article>`).join('');
+
+/* gallery + lightbox */
+$('#gal').innerHTML=GAL.map(g=>`<figure class="${g.k||''} reveal"><img src="${g.s}" alt="${g.c}" loading="lazy"><figcaption>${g.c}</figcaption></figure>`).join('');
+const lb=$('#lb');document.querySelectorAll('.gal figure').forEach(f=>f.onclick=()=>{lb.querySelector('img').src=f.querySelector('img').src;lb.classList.add('open')});
+lb.onclick=e=>{if(e.target!==lb.querySelector('img'))lb.classList.remove('open')};
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- BOOKING ---------- */
+const B={step:0};
+function tourById(id){return TOURS.find(t=>t.id===id)}
+function openBk(id,date,guests,custom){
+ B.step=0;B.tour=id||'fullday';B.custom=custom||null;B.date=date||fmt(tmr);B.time='08:00';B.ad=Math.min(guests||2,6);B.ch=0;B.pick='roseau';B.pay='deposit';
+ const d=new Date(B.date+'T00:00');B.view=new Date(d.getFullYear(),d.getMonth(),1);
+ renderBk();$('#bk').classList.add('open');$('#bk').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+ history.pushState({bk:1},'','#booking');
+}
+function closeBk(fromPop){$('#bk').classList.remove('open');$('#bk').setAttribute('aria-hidden','true');document.body.style.overflow='';if(!fromPop&&location.hash==='#booking')history.back()}
+addEventListener('popstate',()=>{if($('#bk').classList.contains('open'))closeBk(true)});
+$('#bkBack').onclick=()=>{if(B.step>0&&B.step<3){B.step--;renderBk()}else closeBk()};
+$('#bkNext').onclick=()=>{
+ if(B.step===1){const f=['#bName','#bEmail','#bPhone'].map(i=>$(i));const bad=f.find(x=>!x.value.trim());if(bad){bad.focus();bad.style.borderColor='#b5523b';return}
+  B.name=f[0].value;B.email=f[1].value;B.phone=f[2].value;B.ship=$('#bShip').value;B.notes=$('#bNotes').value}
+ if(B.step<3){B.step++;renderBk()}else closeBk()};
+function total(){const t=tourById(B.tour);return t&&t.price?t.price*B.ad:null}
+function renderBk(){
+ const t=tourById(B.tour);const body=$('#bkBody');
+ document.querySelectorAll('.bk-top .prog i').forEach((i,k)=>i.classList.toggle('on',k<=Math.min(B.step,2)));
+ $('#bkBack').querySelector('span').textContent=B.step===0||B.step===3?'Close':'Back';
+ const img=B.custom?'img/devon-shirt.jpg':t.img,title=B.custom?'Your custom day':t.name;
+ const hero=`<div class="bk-hero"><img src="${img}" alt=""><div><small>${B.custom?'Private tour built by you':t.dur+' · Private'}</small><h3>${title}</h3></div></div>`;
+ const tot=total();
+ if(B.step===0){
+  body.innerHTML=hero+(B.custom?`<div class="bk-h">Your stops</div><p style="font-size:.9rem">${B.custom.join(' · ')}</p>`:
+  `<div class="bk-h">Experience</div><select class="tsel" id="bTour">${TOURS.map(x=>`<option value="${x.id}" ${x.id===B.tour?'selected':''}>${x.name}${x.price?' — $'+x.price+' pp':''}</option>`).join('')}</select>`)+
+  `<div class="bk-h">Date</div><div class="cal" id="cal"></div>
+   <div class="bk-h">Pick-up time</div><div class="times" id="times">${['07:30','08:00','08:30','09:00','10:00','13:00'].map(x=>`<button class="${x===B.time?'on':''}">${x}</button>`).join('')}</div>
+   <div class="bk-h">Guests</div>
+   <div class="ctr"><div><b>Adults</b><small>Age 12+</small></div><div class="stepper"><button data-k="ad" data-d="-1">−</button><output>${B.ad}</output><button data-k="ad" data-d="1">+</button></div></div>
+   <div class="ctr"><div><b>Children</b><small>Age 2–11 · price confirmed by DG Tours</small></div><div class="stepper"><button data-k="ch" data-d="-1">−</button><output>${B.ch}</output><button data-k="ch" data-d="1">+</button></div></div>
+   <div class="bk-h">Pick-up</div>
+   <div class="pick" id="pick">${[['roseau','Roseau cruise pier','Cruise passengers'],['cabrits','Cabrits pier','Portsmouth'],['hotel','Hotel / villa','Anywhere on the island'],['airport','Airport','Douglas-Charles']].map(([k,a,b])=>`<button data-p="${k}" class="${B.pick===k?'on':''}">${a}<small>${b}</small></button>`).join('')}</div>`;
+  if(!B.custom)$('#bTour').onchange=e=>{B.tour=e.target.value;renderBk()};
+  drawCal();
+  body.querySelectorAll('#times button').forEach(b=>b.onclick=()=>{B.time=b.textContent;renderBk()});
+  body.querySelectorAll('.stepper button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;B[k]=Math.max(k==='ad'?1:0,Math.min(12,B[k]+ +b.dataset.d));renderBk()});
+  body.querySelectorAll('#pick button').forEach(b=>b.onclick=()=>{B.pick=b.dataset.p;renderBk()});
+  $('#bkNext').textContent='Continue';
+ }
+ if(B.step===1){
+  body.innerHTML=hero+`<div class="bk-h">Your details</div>
+   <input class="inp" id="bName" placeholder="Full name" value="${B.name||''}">
+   <input class="inp" id="bEmail" type="email" placeholder="Email" value="${B.email||''}">
+   <input class="inp" id="bPhone" placeholder="WhatsApp number (with country code)" value="${B.phone||''}">
+   ${B.pick==='roseau'||B.pick==='cabrits'?`<input class="inp" id="bShip" placeholder="Cruise ship name & all-aboard time" value="${B.ship||''}">`:`<input class="inp" id="bShip" placeholder="Hotel / villa name" value="${B.ship||''}">`}
+   <textarea class="inp" id="bNotes" rows="3" placeholder="Anything we should know? (mobility, kids' ages, must-see places)">${B.notes||''}</textarea>
+   <p class="demo-note">Devon will message you on WhatsApp to confirm your plan.</p>`;
+  $('#bkNext').textContent='Continue to payment';
+ }
+ if(B.step===2){
+  const dep=tot?Math.round(tot*.3):null;
+  body.innerHTML=hero+`<div class="bk-h">Summary</div>
+   <div class="sumrow"><span>Date</span><b>${new Date(B.date+'T00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'})} · ${B.time}</b></div>
+   <div class="sumrow"><span>Guests</span><b>${B.ad} adult${B.ad>1?'s':''}${B.ch?`, ${B.ch} child${B.ch>1?'ren':''}`:''}</b></div>
+   <div class="sumrow"><span>Pick-up</span><b>${{roseau:'Roseau cruise pier',cabrits:'Cabrits pier',hotel:'Hotel / villa',airport:'Airport'}[B.pick]}</b></div>
+   ${tot?`<div class="sumrow"><span>${t.name} × ${B.ad}</span><b>$${tot}</b></div><div class="sumrow t"><span>Total</span><span>$${tot} USD</span></div>`:`<div class="sumrow t"><span>Price</span><span>Confirmed by Devon</span></div>`}
+   <div class="bk-h">How would you like to pay?</div>
+   <div class="pick" id="payPick"><button data-p="deposit" class="${B.pay==='deposit'?'on':''}">${dep?'Pay 30% now':'Reserve now'}<small>${dep?'$'+dep+' deposit, rest on the day':'Pay on the day'}</small></button><button data-p="full" class="${B.pay==='full'?'on':''}">Pay in full<small>${tot?'$'+tot+' now':'After price is confirmed'}</small></button></div>
+   <div class="bk-h">Card details</div>
+   <div class="paybox"><div class="card-vis"><span style="font-family:var(--serif);font-size:1rem">DG Tours</span><span class="num" id="cvN">•••• •••• •••• ••••</span><div class="row"><span id="cvName">${B.name||'CARDHOLDER'}</span><span>MM/YY</span></div></div>
+   <input class="inp" id="cNum" placeholder="Card number" inputmode="numeric" maxlength="19"><div class="frow"><input class="inp" placeholder="MM / YY"><input class="inp" placeholder="CVC"></div></div>
+   <p class="demo-note">Demo only — no payment is taken. Card or PayPal can be connected on the live website.</p>`;
+  body.querySelectorAll('#payPick button').forEach(b=>b.onclick=()=>{B.pay=b.dataset.p;renderBk()});
+  $('#cNum').oninput=e=>{let v=e.target.value.replace(/\D/g,'').slice(0,16);e.target.value=v.replace(/(.{4})/g,'$1 ').trim();$('#cvN').textContent=(v+'••••••••••••••••').slice(0,16).replace(/(.{4})/g,'$1 ').trim()};
+  $('#bkNext').textContent=tot&&B.pay==='deposit'?`Pay $${Math.round(tot*.3)} deposit`:tot?`Pay $${tot}`:'Send request';
+ }
+ if(B.step===3){
+  const ref='DG-'+Math.random().toString(36).slice(2,7).toUpperCase();
+  body.innerHTML=`<div class="done"><div class="ok">✓</div><h3>${tot?"You're booked!":'Request sent!'}</h3><p style="color:var(--muted)">Thanks${B.name?', '+B.name.split(' ')[0]:''}. Devon will WhatsApp you to confirm the details.</p><div class="ref">${ref}</div>
+   <div style="text-align:left;margin-top:1rem">${hero}<div class="sumrow"><span>Date</span><b>${B.date} · ${B.time}</b></div><div class="sumrow"><span>Guests</span><b>${B.ad+B.ch}</b></div></div>
+   <a class="btn btn-line" style="margin-top:1.4rem" href="https://wa.me/17673177238" target="_blank" rel="noopener">Message Devon on WhatsApp</a></div>`;
+  $('#bkNext').textContent='Done';
+ }
+ $('#bkTot').innerHTML=tot?`$${tot}<small>${B.ad} adult${B.ad>1?'s':''} · USD</small>`:`<span style="font-size:1.05rem">Price on request</span><small>Devon confirms by WhatsApp</small>`;
+}
+function drawCal(){
+ const c=$('#cal');const v=B.view;const y=v.getFullYear(),m=v.getMonth();
+ const first=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate();
+ let h=`<div class="cal-h"><button id="cPrev">‹</button><b>${v.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}</b><button id="cNext">›</button></div><div class="cal-g">${['M','T','W','T','F','S','S'].map(d=>`<span>${d}</span>`).join('')}`;
+ for(let i=0;i<first;i++)h+='<span></span>';
+ for(let d=1;d<=days;d++){const dt=new Date(y,m,d);const ds=fmt(dt);const past=dt<tmr;const low=false;
+  h+=`<button data-d="${ds}" ${past?'disabled':''} class="${ds===B.date?'sel':''} ${low?'low':''}">${d}</button>`}
+ c.innerHTML=h+'</div>';
+ $('#cPrev').onclick=()=>{B.view=new Date(y,m-1,1);drawCal()};$('#cNext').onclick=()=>{B.view=new Date(y,m+1,1);drawCal()};
+ c.querySelectorAll('.cal-g button').forEach(b=>b.onclick=()=>{B.date=b.dataset.d;drawCal()});
+}
+</script>
+</body>
+</html>
